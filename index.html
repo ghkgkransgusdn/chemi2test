@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>화학Ⅱ 1학기 2차고사 시험범위</title>
+<meta name="description" content="화학Ⅱ 1학기 2차고사 출제교사별 시험범위 안내">
+<meta name="theme-color" content="#EEF3F8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C1219" media="(prefers-color-scheme: dark)">
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+
+<style>
+:root{
+  --bg:#EEF3F8; --bg-grad:#E2EBF4;
+  --card:#FFFFFF;
+  --ink:#15212E; --muted:#5A6B7B; --faint:#8696A6;
+  --line:#E4EBF2;
+  --accent:#1F6FEB; --accent-soft:#EAF1FE;
+  --teal:#0E8E86; --teal-soft:#E2F4F2;
+  --shadow:0 1px 2px rgba(20,40,70,.04), 0 12px 28px -12px rgba(20,40,70,.16);
+  --radius:18px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0C1219; --bg-grad:#0F1925;
+    --card:#141F2C;
+    --ink:#E9EFF5; --muted:#9BABBC; --faint:#6F8195;
+    --line:#243343;
+    --accent:#5B9CFF; --accent-soft:#16273E;
+    --teal:#34C0B4; --teal-soft:#10302E;
+    --shadow:0 1px 2px rgba(0,0,0,.3), 0 16px 32px -14px rgba(0,0,0,.55);
+  }
+}
+
+*{box-sizing:border-box; margin:0; padding:0;}
+html{-webkit-text-size-adjust:100%;}
+body{
+  font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,
+    "Apple SD Gothic Neo","Malgun Gothic","맑은 고딕",system-ui,sans-serif;
+  background:
+    radial-gradient(120% 80% at 100% 0%, var(--bg-grad) 0%, transparent 55%),
+    var(--bg);
+  background-attachment:fixed;
+  color:var(--ink);
+  line-height:1.55;
+  min-height:100dvh;
+  padding:
+    max(20px, env(safe-area-inset-top))
+    max(16px, env(safe-area-inset-right))
+    max(28px, env(safe-area-inset-bottom))
+    max(16px, env(safe-area-inset-left));
+  display:flex; justify-content:center;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{width:100%; max-width:600px;}
+
+.mono{
+  font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+  font-variant-numeric:tabular-nums;
+  letter-spacing:-.01em;
+}
+
+/* ---------- Header ---------- */
+.head{
+  position:relative;
+  padding:30px 24px 26px;
+  border-radius:var(--radius);
+  background:linear-gradient(160deg, var(--accent) 0%, #1858C9 100%);
+  color:#fff;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  opacity:0; transform:translateY(10px);
+  animation:rise .55s cubic-bezier(.2,.7,.2,1) forwards;
+}
+.head .mol{
+  position:absolute; top:-26px; right:-26px;
+  width:180px; height:180px; opacity:.18;
+  stroke:#fff; stroke-width:5; fill:none; stroke-linecap:round;
+}
+.eyebrow{
+  font-size:12.5px; font-weight:600; letter-spacing:.14em;
+  text-transform:uppercase; opacity:.82; margin-bottom:9px;
+}
+.head h1{
+  font-size:clamp(25px, 6.6vw, 33px);
+  font-weight:800; letter-spacing:-.02em; line-height:1.18;
+}
+.head .sub{
+  margin-top:9px; font-size:14px; font-weight:500;
+  opacity:.85;
+}
+
+/* ---------- Cards ---------- */
+.cards{margin-top:14px; display:flex; flex-direction:column; gap:12px;}
+.card{
+  position:relative;
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:20px 20px 18px;
+  box-shadow:var(--shadow);
+  opacity:0; transform:translateY(10px);
+  animation:rise .55s cubic-bezier(.2,.7,.2,1) forwards;
+}
+.card::before{
+  content:""; position:absolute; left:0; top:18px; bottom:18px;
+  width:4px; border-radius:0 4px 4px 0; background:var(--accent);
+}
+.card:nth-child(1){animation-delay:.08s;}
+.card:nth-child(2){animation-delay:.16s;}
+.card:nth-child(3){animation-delay:.24s;}
+
+.teacher{
+  display:flex; align-items:baseline; gap:9px; margin-bottom:14px;
+}
+.teacher .name{font-size:19px; font-weight:700; letter-spacing:-.01em;}
+.teacher .role{font-size:12px; font-weight:500; color:var(--faint);}
+
+.rows{display:flex; flex-direction:column; gap:9px;}
+.row{
+  display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+  font-size:15px;
+}
+.src{
+  flex:0 0 auto;
+  font-size:12px; font-weight:600; letter-spacing:.01em;
+  padding:3px 9px; border-radius:7px;
+  background:var(--accent-soft); color:var(--accent);
+}
+.src.ws{background:var(--teal-soft); color:var(--teal);}
+.detail{flex:1 1 auto; min-width:0; color:var(--ink); font-weight:500;}
+.pages{
+  flex:0 0 auto; font-size:14px; font-weight:600; color:var(--muted);
+}
+
+/* question count chips */
+.counts{
+  margin-top:16px; padding-top:14px; border-top:1px dashed var(--line);
+  display:flex; gap:8px; flex-wrap:wrap;
+}
+.chip{
+  display:inline-flex; align-items:baseline; gap:6px;
+  font-size:13px; font-weight:600; color:var(--muted);
+  background:transparent; border:1px solid var(--line);
+  padding:6px 12px; border-radius:999px;
+}
+.chip b{font-size:15px; color:var(--ink); font-weight:800;}
+
+/* ---------- Summary + footer ---------- */
+.summary{
+  margin-top:14px; padding:16px 20px;
+  background:var(--card); border:1px solid var(--line);
+  border-radius:var(--radius); box-shadow:var(--shadow);
+  display:flex; align-items:center; justify-content:space-between;
+  gap:12px; flex-wrap:wrap;
+  opacity:0; transform:translateY(10px);
+  animation:rise .55s cubic-bezier(.2,.7,.2,1) .32s forwards;
+}
+.summary .label{font-size:13px; font-weight:600; color:var(--muted);}
+.summary .nums{display:flex; gap:18px;}
+.summary .nums span{font-size:14px; color:var(--muted); font-weight:500;}
+.summary .nums b{color:var(--ink); font-weight:800; font-size:16px;}
+
+.foot{
+  margin-top:20px; text-align:center;
+  font-size:12.5px; color:var(--faint); line-height:1.7;
+}
+.foot strong{color:var(--muted); font-weight:600;}
+
+@keyframes rise{to{opacity:1; transform:none;}}
+@media (prefers-reduced-motion: reduce){
+  .head,.card,.summary{animation:none; opacity:1; transform:none;}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="head">
+    <svg class="mol" viewBox="0 0 100 100" aria-hidden="true">
+      <polygon points="50,18 74,32 74,60 50,74 26,60 26,32"/>
+      <circle cx="50" cy="18" r="5"/><circle cx="74" cy="32" r="5"/>
+      <circle cx="74" cy="60" r="5"/><circle cx="50" cy="74" r="5"/>
+      <circle cx="26" cy="60" r="5"/><circle cx="26" cy="32" r="5"/>
+      <line x1="50" y1="74" x2="50" y2="92"/><circle cx="50" cy="92" r="5"/>
+    </svg>
+    <div class="eyebrow">화학 Ⅱ · 1학기</div>
+    <h1>2차고사 시험범위</h1>
+    <div class="sub">출제교사별 시험 범위 안내</div>
+  </header>
+
+  <section class="cards">
+
+    <article class="card">
+      <div class="teacher"><span class="name">송지은</span><span class="role">출제교사</span></div>
+      <div class="rows">
+        <div class="row">
+          <span class="src">교과서</span>
+          <span class="detail">교과서 본문</span>
+          <span class="pages mono">p.10 ~ p.37</span>
+        </div>
+      </div>
+      <div class="counts">
+        <span class="chip">객관식 <b>5</b>문항</span>
+        <span class="chip">서·논술형 <b>2</b>문항</span>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="teacher"><span class="name">정명화</span><span class="role">출제교사</span></div>
+      <div class="rows">
+        <div class="row">
+          <span class="src">교과서</span>
+          <span class="detail">2단원 · 반응엔탈피와 화학 평형</span>
+          <span class="pages mono">p.60 ~ p.95</span>
+        </div>
+        <div class="row">
+          <span class="src ws">학습지</span>
+          <span class="detail">학습지</span>
+          <span class="pages mono">p.1 ~ p.17</span>
+        </div>
+      </div>
+      <div class="counts">
+        <span class="chip">객관식 <b>5</b>문항</span>
+        <span class="chip">서·논술형 <b>2</b>문항</span>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="teacher"><span class="name">문현우</span><span class="role">출제교사</span></div>
+      <div class="rows">
+        <div class="row">
+          <span class="src ws">학습지</span>
+          <span class="detail">3단원 · 반응 속도</span>
+          <span class="pages mono">4장</span>
+        </div>
+      </div>
+      <div class="counts">
+        <span class="chip">객관식 <b>5</b>문항</span>
+        <span class="chip">서·논술형 <b>2</b>문항</span>
+      </div>
+    </article>
+
+  </section>
+
+  <section class="summary">
+    <span class="label">전체 문항 수</span>
+    <div class="nums">
+      <span>객관식 <b>15</b></span>
+      <span>서·논술형 <b>6</b></span>
+      <span>합계 <b>21</b></span>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <strong>김해율하고등학교</strong> · 화학Ⅱ<br>
+    시험 범위는 수업 중 공지를 우선으로 합니다.
+  </footer>
+
+</main>
+</body>
+</html>
